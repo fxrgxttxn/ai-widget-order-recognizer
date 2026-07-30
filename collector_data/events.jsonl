@@ -1,0 +1,163 @@
+{"ts": "2025-08-25T17:19:21Z", "event": "recognition_batch", "session_id": "fe940981-100a-4b4e-8ec6-fdc940f99d03", "deal_id": null, "count": 28}
+{"ts": "2025-08-26T06:23:39Z", "event": "recognition_batch", "session_id": "31ec658d-9b8a-4292-8a60-afe352ad1037", "deal_id": null, "count": 34}
+{"ts": "2025-08-26T06:24:00Z", "event": "finalize_table", "session_id": "31ec658d-9b8a-4292-8a60-afe352ad1037", "count": 34}
+{"ts": "2025-08-26T07:27:57Z", "event": "recognition_batch", "session_id": "f2c0e1f1-62b3-4523-bdd9-3d34bbf00b41", "deal_id": null, "count": 18}
+{"ts": "2025-08-26T07:28:11Z", "event": "finalize_table", "session_id": "f2c0e1f1-62b3-4523-bdd9-3d34bbf00b41", "count": 18}
+{"ts": "2025-08-26T08:07:48Z", "event": "recognition_batch", "session_id": "e239dd9f-ebd3-4658-bb3d-489640100bbc", "deal_id": null, "count": 6}
+{"ts": "2025-08-26T08:07:55Z", "event": "finalize_table", "session_id": "e239dd9f-ebd3-4658-bb3d-489640100bbc", "count": 6}
+{"ts": "2025-08-26T08:11:01Z", "event": "recognition_batch", "session_id": "39a3e203-4477-43a0-9c94-cd8e9506d5e2", "deal_id": null, "count": 6}
+{"ts": "2025-08-26T08:11:10Z", "event": "finalize_table", "session_id": "39a3e203-4477-43a0-9c94-cd8e9506d5e2", "count": 6}
+{"ts": "2025-08-26T08:39:23Z", "event": "recognition_batch", "session_id": "dcf0a053-c45d-4621-9591-3057b796d973", "deal_id": null, "count": 10}
+{"ts": "2025-08-26T08:42:42Z", "event": "finalize_table", "session_id": "dcf0a053-c45d-4621-9591-3057b796d973", "count": 10}
+{"ts": "2025-08-26T08:59:24Z", "event": "recognition_batch", "session_id": "5deac0c9-bbfd-47d0-a5ed-0ec021b827d4", "deal_id": null, "count": 9}
+{"ts": "2025-08-26T09:00:53Z", "event": "finalize_table", "session_id": "5deac0c9-bbfd-47d0-a5ed-0ec021b827d4", "count": 9}
+{"ts": "2025-08-26T09:47:32Z", "event": "recognition_batch", "session_id": "00a4bac2-79ff-4d3f-9f7e-3a6211c66df6", "deal_id": null, "count": 34}
+{"ts": "2025-08-26T09:55:29Z", "event": "recognition_batch", "session_id": "495f80f2-fbf2-45d9-beb7-70e064e7e13b", "deal_id": null, "count": 3}
+{"ts": "2025-08-26T10:56:15Z", "event": "recognition_batch", "session_id": "8200a460-4c18-46de-8bb8-9ef3276654e0", "deal_id": null, "count": 3}
+{"ts": "2025-08-26T10:56:17Z", "event": "finalize_table", "session_id": "8200a460-4c18-46de-8bb8-9ef3276654e0", "count": 3}
+{"ts": "2025-08-26T10:56:48Z", "event": "recognition_batch", "session_id": "5f34f407-b82a-421f-b5c4-f94c6135ed73", "deal_id": null, "count": 3}
+{"ts": "2025-08-26T10:56:51Z", "event": "finalize_table", "session_id": "5f34f407-b82a-421f-b5c4-f94c6135ed73", "count": 3}
+{"ts": "2025-08-26T11:05:44Z", "event": "recognition_batch", "session_id": "d4df1d58-3f4c-40ba-996a-f1fe0363376a", "deal_id": null, "count": 1}
+{"ts": "2025-08-26T11:05:46Z", "event": "finalize_table", "session_id": "d4df1d58-3f4c-40ba-996a-f1fe0363376a", "count": 1}
+{"ts": "2025-08-26T12:02:57Z", "event": "recognition_batch", "session_id": "5371def1-63e0-48c2-bb22-00daeec92835", "deal_id": null, "count": 1}
+{"ts": "2025-08-26T12:05:20Z", "event": "recognition_batch", "session_id": "9381717f-a734-41ce-9b9e-ca46d4a7ba0a", "deal_id": null, "count": 1}
+{"ts": "2025-08-26T12:05:24Z", "event": "finalize_table", "session_id": "9381717f-a734-41ce-9b9e-ca46d4a7ba0a", "count": 1}
+{"ts": "2025-08-26T12:56:34Z", "event": "recognition_batch", "session_id": "ef5c1713-55f6-41df-a982-0df99742c64d", "deal_id": null, "count": 1}
+{"ts": "2025-08-26T12:59:20Z", "event": "recognition_batch", "session_id": "44ea5fc0-82d4-4e6b-84f9-07e021a491fb", "deal_id": null, "count": 3}
+{"ts": "2025-08-26T14:44:33Z", "event": "recognition_batch", "session_id": "670abae5-ef52-4c61-bb06-97e804cecf6b", "deal_id": null, "count": 12}
+{"ts": "2025-08-26T14:44:39Z", "event": "finalize_table", "session_id": "670abae5-ef52-4c61-bb06-97e804cecf6b", "count": 12}
+{"ts": "2025-08-27T08:32:16Z", "event": "recognition_batch", "session_id": "cee83a2f-0681-4178-b1c2-e01ad8c354f4", "deal_id": null, "count": 12}
+{"ts": "2025-08-27T08:33:41Z", "event": "finalize_table", "session_id": "cee83a2f-0681-4178-b1c2-e01ad8c354f4", "count": 12}
+{"ts": "2025-08-27T08:53:25Z", "event": "recognition_batch", "session_id": "9ed533d6-3bb9-4c14-8a82-a5f9144cd86c", "deal_id": null, "count": 34}
+{"ts": "2025-08-27T09:00:11Z", "event": "recognition_batch", "session_id": "393f10e1-28a5-4c2a-bce4-33559d737c1c", "deal_id": null, "count": 34}
+{"ts": "2025-08-27T09:01:30Z", "event": "finalize_table", "session_id": "393f10e1-28a5-4c2a-bce4-33559d737c1c", "count": 34}
+{"ts": "2025-08-27T10:42:41Z", "event": "recognition_batch", "session_id": "4c745cb4-dc00-450e-8d87-744c8966f1eb", "deal_id": null, "count": 10}
+{"ts": "2025-08-27T10:43:57Z", "event": "finalize_table", "session_id": "4c745cb4-dc00-450e-8d87-744c8966f1eb", "count": 10}
+{"ts": "2025-08-27T10:51:37Z", "event": "recognition_batch", "session_id": "2b0dac61-c834-4b4a-8bb1-96574e8b2ae7", "deal_id": null, "count": 14}
+{"ts": "2025-08-27T10:52:24Z", "event": "finalize_table", "session_id": "2b0dac61-c834-4b4a-8bb1-96574e8b2ae7", "count": 14}
+{"ts": "2025-08-27T12:28:29Z", "event": "recognition_batch", "session_id": "40be6fa1-c753-41c2-8442-12be15a25f8b", "deal_id": null, "count": 6}
+{"ts": "2025-08-27T12:30:37Z", "event": "finalize_table", "session_id": "40be6fa1-c753-41c2-8442-12be15a25f8b", "count": 6}
+{"ts": "2025-08-27T13:19:19Z", "event": "recognition_batch", "session_id": "33931faf-1762-4e0a-95b1-92c2b08988ea", "deal_id": null, "count": 48}
+{"ts": "2025-08-27T13:38:02Z", "event": "recognition_batch", "session_id": "61a32bd1-6f60-4457-b97e-65c90c0315ce", "deal_id": null, "count": 37}
+{"ts": "2025-08-27T14:08:58Z", "event": "recognition_batch", "session_id": "a1cd1acf-f260-42b0-ad20-3e5f4c618d7b", "deal_id": null, "count": 1}
+{"ts": "2025-08-27T14:09:36Z", "event": "finalize_table", "session_id": "a1cd1acf-f260-42b0-ad20-3e5f4c618d7b", "count": 1}
+{"ts": "2025-08-27T14:43:48Z", "event": "recognition_batch", "session_id": "1160d585-a1d9-4e44-8259-00873c2d48d5", "deal_id": null, "count": 29}
+{"ts": "2025-08-27T14:44:22Z", "event": "finalize_table", "session_id": "1160d585-a1d9-4e44-8259-00873c2d48d5", "count": 29}
+{"ts": "2025-08-28T06:29:13Z", "event": "recognition_batch", "session_id": "85defd1c-3b13-4bb5-9079-8e08a062008b", "deal_id": null, "count": 8}
+{"ts": "2025-08-28T06:29:20Z", "event": "finalize_table", "session_id": "85defd1c-3b13-4bb5-9079-8e08a062008b", "count": 8}
+{"ts": "2025-08-28T06:31:02Z", "event": "recognition_batch", "session_id": "11176b01-f5b3-412f-be4c-2fe10a6d191f", "deal_id": null, "count": 4}
+{"ts": "2025-08-28T06:35:26Z", "event": "recognition_batch", "session_id": "35bda23f-ff8d-4005-ba6e-b8bf08d9736e", "deal_id": null, "count": 5}
+{"ts": "2025-08-28T06:35:31Z", "event": "finalize_table", "session_id": "35bda23f-ff8d-4005-ba6e-b8bf08d9736e", "count": 5}
+{"ts": "2025-08-28T06:38:26Z", "event": "recognition_batch", "session_id": "3482c5b2-0f9a-4bcc-9b2e-09d8e6e0662d", "deal_id": null, "count": 17}
+{"ts": "2025-08-28T06:40:43Z", "event": "finalize_table", "session_id": "3482c5b2-0f9a-4bcc-9b2e-09d8e6e0662d", "count": 17}
+{"ts": "2025-08-28T06:44:12Z", "event": "recognition_batch", "session_id": "20623968-a268-4985-b628-ae8f8058d1a0", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T06:44:15Z", "event": "finalize_table", "session_id": "20623968-a268-4985-b628-ae8f8058d1a0", "count": 1}
+{"ts": "2025-08-28T06:48:15Z", "event": "recognition_batch", "session_id": "6b2756b1-23b8-481d-9eb6-01396bb8040d", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T06:48:47Z", "event": "finalize_table", "session_id": "6b2756b1-23b8-481d-9eb6-01396bb8040d", "count": 1}
+{"ts": "2025-08-28T06:50:32Z", "event": "recognition_batch", "session_id": "64fe2a13-b4e7-41a5-ad93-4a3cdf8b4b86", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T06:57:49Z", "event": "recognition_batch", "session_id": "1724042c-f0fe-4794-9acd-e5052ec497c8", "deal_id": null, "count": 10}
+{"ts": "2025-08-28T06:57:54Z", "event": "finalize_table", "session_id": "1724042c-f0fe-4794-9acd-e5052ec497c8", "count": 10}
+{"ts": "2025-08-28T07:13:50Z", "event": "recognition_batch", "session_id": "0235f58f-30c7-48bb-bb84-47e9f552b796", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T07:14:26Z", "event": "finalize_table", "session_id": "0235f58f-30c7-48bb-bb84-47e9f552b796", "count": 1}
+{"ts": "2025-08-28T08:21:20Z", "event": "recognition_batch", "session_id": "7cfa190e-78f4-429b-b8a1-4460a98eb99b", "deal_id": null, "count": 71}
+{"ts": "2025-08-28T08:38:50Z", "event": "recognition_batch", "session_id": "e20ee956-fc61-440e-b794-878a57fa0572", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T08:38:53Z", "event": "finalize_table", "session_id": "e20ee956-fc61-440e-b794-878a57fa0572", "count": 1}
+{"ts": "2025-08-28T09:30:20Z", "event": "recognition_batch", "session_id": "b9b6d06f-b645-4e20-83eb-8cdcb7b43c96", "deal_id": null, "count": 87}
+{"ts": "2025-08-28T09:31:43Z", "event": "finalize_table", "session_id": "b9b6d06f-b645-4e20-83eb-8cdcb7b43c96", "count": 87}
+{"ts": "2025-08-28T09:59:34Z", "event": "recognition_batch", "session_id": "27122f73-afd9-4979-a4b1-a059ee51d35a", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T09:59:38Z", "event": "finalize_table", "session_id": "27122f73-afd9-4979-a4b1-a059ee51d35a", "count": 1}
+{"ts": "2025-08-28T11:33:10Z", "event": "recognition_batch", "session_id": "ac7d863b-4fdb-49f4-bdf2-a65bb1b70487", "deal_id": null, "count": 5}
+{"ts": "2025-08-28T11:33:26Z", "event": "finalize_table", "session_id": "ac7d863b-4fdb-49f4-bdf2-a65bb1b70487", "count": 5}
+{"ts": "2025-08-28T11:38:53Z", "event": "recognition_batch", "session_id": "b1993ff1-304e-45f3-930e-2d3a25a2f0ed", "deal_id": null, "count": 12}
+{"ts": "2025-08-28T11:38:56Z", "event": "finalize_table", "session_id": "b1993ff1-304e-45f3-930e-2d3a25a2f0ed", "count": 12}
+{"ts": "2025-08-28T11:46:27Z", "event": "recognition_batch", "session_id": "36080379-295d-42e2-b24d-436e6abf84e2", "deal_id": null, "count": 49}
+{"ts": "2025-08-28T11:46:34Z", "event": "finalize_table", "session_id": "36080379-295d-42e2-b24d-436e6abf84e2", "count": 49}
+{"ts": "2025-08-28T12:26:05Z", "event": "recognition_batch", "session_id": "636d47d2-0d22-4da0-bacd-8256ded66244", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T12:26:10Z", "event": "finalize_table", "session_id": "636d47d2-0d22-4da0-bacd-8256ded66244", "count": 1}
+{"ts": "2025-08-28T12:34:15Z", "event": "recognition_batch", "session_id": "7d8be0c3-0dda-4875-be4e-0cd4c98aefa9", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T12:34:20Z", "event": "finalize_table", "session_id": "7d8be0c3-0dda-4875-be4e-0cd4c98aefa9", "count": 1}
+{"ts": "2025-08-28T12:52:54Z", "event": "recognition_batch", "session_id": "cf475bcb-0935-42fd-a071-9fa90432b020", "deal_id": null, "count": 12}
+{"ts": "2025-08-28T12:56:57Z", "event": "finalize_table", "session_id": "cf475bcb-0935-42fd-a071-9fa90432b020", "count": 12}
+{"ts": "2025-08-28T13:11:10Z", "event": "recognition_batch", "session_id": "8da6ceb5-7a79-4abd-ad01-99ba09400da1", "deal_id": null, "count": 3}
+{"ts": "2025-08-28T13:11:22Z", "event": "finalize_table", "session_id": "8da6ceb5-7a79-4abd-ad01-99ba09400da1", "count": 3}
+{"ts": "2025-08-28T13:15:04Z", "event": "recognition_batch", "session_id": "cff952f2-53dd-485e-9231-0e6cd21efcc1", "deal_id": null, "count": 8}
+{"ts": "2025-08-28T13:15:52Z", "event": "finalize_table", "session_id": "cff952f2-53dd-485e-9231-0e6cd21efcc1", "count": 8}
+{"ts": "2025-08-28T14:10:45Z", "event": "recognition_batch", "session_id": "f169be7c-be25-4e95-b1aa-9d30ea011c1b", "deal_id": null, "count": 1}
+{"ts": "2025-08-28T14:11:33Z", "event": "finalize_table", "session_id": "f169be7c-be25-4e95-b1aa-9d30ea011c1b", "count": 1}
+{"ts": "2025-08-29T06:52:58Z", "event": "recognition_batch", "session_id": "71576e02-b81b-4dd5-aba1-b223cd8cf5e3", "deal_id": null, "count": 76}
+{"ts": "2025-08-29T07:02:51Z", "event": "finalize_table", "session_id": "71576e02-b81b-4dd5-aba1-b223cd8cf5e3", "count": 76}
+{"ts": "2025-08-29T07:12:01Z", "event": "recognition_batch", "session_id": "759eebea-7fe3-43e5-9b20-17e500654c98", "deal_id": null, "count": 1}
+{"ts": "2025-08-29T07:12:04Z", "event": "finalize_table", "session_id": "759eebea-7fe3-43e5-9b20-17e500654c98", "count": 1}
+{"ts": "2025-08-29T07:22:20Z", "event": "recognition_batch", "session_id": "b776a3ea-2b7a-439e-9670-65f39fa31a8b", "deal_id": null, "count": 1}
+{"ts": "2025-08-29T07:22:26Z", "event": "finalize_table", "session_id": "b776a3ea-2b7a-439e-9670-65f39fa31a8b", "count": 1}
+{"ts": "2025-08-29T08:35:17Z", "event": "recognition_batch", "session_id": "c882c592-047a-41ee-9494-5a8a2299de92", "deal_id": null, "count": 8}
+{"ts": "2025-08-29T08:35:23Z", "event": "finalize_table", "session_id": "c882c592-047a-41ee-9494-5a8a2299de92", "count": 8}
+{"ts": "2025-08-29T09:35:56Z", "event": "recognition_batch", "session_id": "c5c53f81-b65c-4379-878f-38c9637dd654", "deal_id": null, "count": 1}
+{"ts": "2025-08-29T09:36:20Z", "event": "finalize_table", "session_id": "c5c53f81-b65c-4379-878f-38c9637dd654", "count": 1}
+{"ts": "2025-08-29T09:53:47Z", "event": "recognition_batch", "session_id": "cafea9b5-bca0-4f2a-bad0-e7e3967d3096", "deal_id": null, "count": 10}
+{"ts": "2025-08-29T09:53:57Z", "event": "recognition_batch", "session_id": "a4bdd9fe-cb7f-4e06-9146-de5cb4157741", "deal_id": null, "count": 11}
+{"ts": "2025-08-29T16:35:59Z", "event": "recognition_batch", "session_id": "d993f07a-361c-47a2-93ff-4b269ff63eaa", "deal_id": null, "count": 48}
+{"ts": "2025-08-29T16:42:41Z", "event": "recognition_batch", "session_id": "1235340e-7ae3-4a92-bcba-2fcfd8c68b3c", "deal_id": null, "count": 27}
+{"ts": "2025-08-29T16:43:39Z", "event": "finalize_table", "session_id": "1235340e-7ae3-4a92-bcba-2fcfd8c68b3c", "count": 27}
+{"ts": "2025-08-29T17:08:56Z", "event": "recognition_batch", "session_id": "558e29d4-12ab-446f-9748-be74acbda786", "deal_id": null, "count": 116}
+{"ts": "2025-09-02T06:43:25Z", "event": "recognition_batch", "session_id": "2ca4c8d1-b9e0-4cf3-9b0f-17a3861ef377", "deal_id": null, "count": 16}
+{"ts": "2025-09-02T06:49:21Z", "event": "finalize_table", "session_id": "2ca4c8d1-b9e0-4cf3-9b0f-17a3861ef377", "count": 16}
+{"ts": "2025-09-02T06:52:16Z", "event": "recognition_batch", "session_id": "69ebece8-4659-4f79-a633-a18d38dfcbce", "deal_id": null, "count": 15}
+{"ts": "2025-09-02T07:04:04Z", "event": "recognition_batch", "session_id": "23e203f0-59ee-42b5-9c4e-b66b7c240e87", "deal_id": null, "count": 4}
+{"ts": "2025-09-02T09:38:32Z", "event": "recognition_batch", "session_id": "24d297ac-7fcb-45f6-9de4-142bcf82bfbf", "deal_id": null, "count": 1}
+{"ts": "2025-09-02T11:12:19Z", "event": "recognition_batch", "session_id": "7c922e11-75d0-40cc-b54a-bdce35ee7043", "deal_id": null, "count": 179}
+{"ts": "2025-09-02T13:39:26Z", "event": "recognition_batch", "session_id": "d71a0eda-5303-462c-ae82-36528a441d5e", "deal_id": null, "count": 3}
+{"ts": "2025-09-02T13:39:56Z", "event": "finalize_table", "session_id": "d71a0eda-5303-462c-ae82-36528a441d5e", "count": 3}
+{"ts": "2025-09-02T13:42:02Z", "event": "recognition_batch", "session_id": "4fa3e889-5bf8-4bde-ae30-a2b482d6f39d", "deal_id": null, "count": 3}
+{"ts": "2025-09-02T13:46:43Z", "event": "recognition_batch", "session_id": "a19b5c15-82e7-45f5-b0f9-919905639321", "deal_id": null, "count": 1}
+{"ts": "2025-09-02T13:46:51Z", "event": "finalize_table", "session_id": "a19b5c15-82e7-45f5-b0f9-919905639321", "count": 1}
+{"ts": "2025-09-03T07:16:13Z", "event": "recognition_batch", "session_id": "81ae10e9-f4d2-4d4f-8bbc-cf3f90eb325e", "deal_id": null, "count": 1}
+{"ts": "2025-09-03T07:16:50Z", "event": "finalize_table", "session_id": "81ae10e9-f4d2-4d4f-8bbc-cf3f90eb325e", "count": 1}
+{"ts": "2025-09-03T07:36:28Z", "event": "recognition_batch", "session_id": "2bd86342-9d13-402f-b357-94501e10d341", "deal_id": null, "count": 1}
+{"ts": "2025-09-03T07:37:16Z", "event": "finalize_table", "session_id": "2bd86342-9d13-402f-b357-94501e10d341", "count": 1}
+{"ts": "2025-09-03T07:41:47Z", "event": "recognition_batch", "session_id": "97f8ecdf-9d72-42cf-b115-3b4c84f670ef", "deal_id": null, "count": 18}
+{"ts": "2025-09-03T07:42:18Z", "event": "finalize_table", "session_id": "97f8ecdf-9d72-42cf-b115-3b4c84f670ef", "count": 18}
+{"ts": "2025-09-03T08:06:26Z", "event": "recognition_batch", "session_id": "8b9e5ffa-a5c9-4677-a41f-4cbe27601cb5", "deal_id": null, "count": 9}
+{"ts": "2025-09-03T08:06:34Z", "event": "finalize_table", "session_id": "8b9e5ffa-a5c9-4677-a41f-4cbe27601cb5", "count": 9}
+{"ts": "2025-09-03T08:44:27Z", "event": "recognition_batch", "session_id": "172b272b-598a-49ed-8662-b2ade2ba3666", "deal_id": null, "count": 3}
+{"ts": "2025-09-03T08:44:31Z", "event": "finalize_table", "session_id": "172b272b-598a-49ed-8662-b2ade2ba3666", "count": 3}
+{"ts": "2025-09-03T11:04:30Z", "event": "recognition_batch", "session_id": "8e99fba5-5f61-4e36-ba86-2ee355c3f3a7", "deal_id": null, "count": 20}
+{"ts": "2025-09-03T11:04:35Z", "event": "finalize_table", "session_id": "8e99fba5-5f61-4e36-ba86-2ee355c3f3a7", "count": 20}
+{"ts": "2025-09-03T11:26:24Z", "event": "recognition_batch", "session_id": "83ab47d6-eec5-42df-9576-dc2ae54b0f69", "deal_id": null, "count": 13}
+{"ts": "2025-09-03T11:26:58Z", "event": "finalize_table", "session_id": "83ab47d6-eec5-42df-9576-dc2ae54b0f69", "count": 13}
+{"ts": "2025-09-04T06:18:20Z", "event": "recognition_batch", "session_id": "ed8d87ec-9bc7-4696-aff6-9e15d6898427", "deal_id": null, "count": 18}
+{"ts": "2025-09-04T06:18:24Z", "event": "finalize_table", "session_id": "ed8d87ec-9bc7-4696-aff6-9e15d6898427", "count": 18}
+{"ts": "2025-09-04T06:33:51Z", "event": "recognition_batch", "session_id": "7f4e7644-e45b-4abc-b85a-e237ceaebf5c", "deal_id": null, "count": 4}
+{"ts": "2025-09-04T06:33:55Z", "event": "finalize_table", "session_id": "7f4e7644-e45b-4abc-b85a-e237ceaebf5c", "count": 4}
+{"ts": "2025-09-04T08:08:55Z", "event": "recognition_batch", "session_id": "4b99528e-e9cf-4ceb-ad65-bf532fd3f1d7", "deal_id": null, "count": 25}
+{"ts": "2025-09-04T08:09:00Z", "event": "finalize_table", "session_id": "4b99528e-e9cf-4ceb-ad65-bf532fd3f1d7", "count": 25}
+{"ts": "2025-09-04T08:22:59Z", "event": "recognition_batch", "session_id": "b1fd12b8-26bc-49e1-8d26-609cf9382241", "deal_id": null, "count": 8}
+{"ts": "2025-09-04T08:23:02Z", "event": "finalize_table", "session_id": "b1fd12b8-26bc-49e1-8d26-609cf9382241", "count": 8}
+{"ts": "2025-09-04T11:41:53Z", "event": "recognition_batch", "session_id": "5997578c-69c5-4b6f-ac72-d4befe9203af", "deal_id": null, "count": 9}
+{"ts": "2025-09-04T11:41:58Z", "event": "finalize_table", "session_id": "5997578c-69c5-4b6f-ac72-d4befe9203af", "count": 9}
+{"ts": "2025-09-04T13:54:40Z", "event": "recognition_batch", "session_id": "d0b06aba-3cb2-47ed-9500-f09d3a2978f0", "deal_id": null, "count": 40}
+{"ts": "2025-09-04T13:58:00Z", "event": "finalize_table", "session_id": "d0b06aba-3cb2-47ed-9500-f09d3a2978f0", "count": 40}
+{"ts": "2025-09-05T09:55:30Z", "event": "recognition_batch", "session_id": "052abc1b-b3b7-46e5-8eb2-147d9bc69a25", "deal_id": null, "count": 24}
+{"ts": "2025-09-05T09:56:20Z", "event": "finalize_table", "session_id": "052abc1b-b3b7-46e5-8eb2-147d9bc69a25", "count": 24}
+{"ts": "2025-09-05T10:43:46Z", "event": "recognition_batch", "session_id": "daefd236-4c0c-42fc-87b7-0c6802ab7c95", "deal_id": null, "count": 24}
+{"ts": "2025-09-05T11:06:22Z", "event": "recognition_batch", "session_id": "9f00dd92-dc73-4ba7-8c18-017424b66ccb", "deal_id": null, "count": 24}
+{"ts": "2025-09-08T07:28:59Z", "event": "recognition_batch", "session_id": "2acee650-f735-4524-8a6d-d47be263357b", "deal_id": null, "count": 1}
+{"ts": "2025-09-08T07:29:01Z", "event": "finalize_table", "session_id": "2acee650-f735-4524-8a6d-d47be263357b", "count": 1}
+{"ts": "2025-09-08T07:47:11Z", "event": "recognition_batch", "session_id": "3d6b73d9-7c37-4550-a27b-d0f1be09154a", "deal_id": null, "count": 19}
+{"ts": "2025-09-08T07:47:16Z", "event": "finalize_table", "session_id": "3d6b73d9-7c37-4550-a27b-d0f1be09154a", "count": 19}
+{"ts": "2025-09-08T08:14:05Z", "event": "recognition_batch", "session_id": "a8011803-9969-446c-b1cd-58a170254716", "deal_id": null, "count": 4}
+{"ts": "2025-09-08T09:10:24Z", "event": "recognition_batch", "session_id": "52f9f0f6-eb1e-4467-a045-9240f74bbd1d", "deal_id": null, "count": 23}
+{"ts": "2025-09-08T09:11:44Z", "event": "finalize_table", "session_id": "52f9f0f6-eb1e-4467-a045-9240f74bbd1d", "count": 23}
+{"ts": "2025-09-08T09:20:18Z", "event": "recognition_batch", "session_id": "1d7cb358-4300-40dd-bb6d-6822ffb2078b", "deal_id": null, "count": 3}
+{"ts": "2025-09-08T09:20:23Z", "event": "finalize_table", "session_id": "1d7cb358-4300-40dd-bb6d-6822ffb2078b", "count": 3}
+{"ts": "2025-09-08T09:57:40Z", "event": "recognition_batch", "session_id": "043c02b9-ca81-4ada-baa6-4b1c3aab5758", "deal_id": null, "count": 3}
+{"ts": "2025-09-08T09:59:27Z", "event": "recognition_batch", "session_id": "736e260c-c333-41d5-941c-2ea7cc17a97d", "deal_id": null, "count": 4}
+{"ts": "2025-09-08T10:00:16Z", "event": "finalize_table", "session_id": "736e260c-c333-41d5-941c-2ea7cc17a97d", "count": 4}
+{"ts": "2025-09-08T10:05:04Z", "event": "recognition_batch", "session_id": "57c18e73-d075-4057-a288-34a4d05d8436", "deal_id": null, "count": 4}
+{"ts": "2025-09-08T11:13:03Z", "event": "recognition_batch", "session_id": "40509a2e-8aec-4e7f-b114-5110273f2a96", "deal_id": null, "count": 15}
+{"ts": "2025-09-08T11:13:35Z", "event": "recognition_batch", "session_id": "121ba978-f65b-4037-aa6c-e277b006828d", "deal_id": null, "count": 1}
+{"ts": "2025-09-08T11:35:33Z", "event": "recognition_batch", "session_id": "c87dc753-a147-46c6-a374-bf03beed434c", "deal_id": null, "count": 3}
+{"ts": "2025-09-08T11:36:25Z", "event": "finalize_table", "session_id": "c87dc753-a147-46c6-a374-bf03beed434c", "count": 3}
+{"ts": "2025-09-08T12:01:19Z", "event": "recognition_batch", "session_id": "40f3072e-3cda-4da9-9899-238df477217c", "deal_id": null, "count": 2}
+{"ts": "2025-09-08T12:01:22Z", "event": "finalize_table", "session_id": "40f3072e-3cda-4da9-9899-238df477217c", "count": 2}
+{"ts": "2025-09-08T12:08:01Z", "event": "recognition_batch", "session_id": "e3c25088-6297-494a-ae38-40d47c0724cf", "deal_id": null, "count": 2}

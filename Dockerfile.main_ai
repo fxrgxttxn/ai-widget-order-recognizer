@@ -1,0 +1,9 @@
+FROM python:3.10-slim
+WORKDIR /app
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY main_ai.py ./
+COPY categories_with_seo_v3.json ./
+COPY categories_with_seo_v3_1.json ./
+COPY index_gx ./index_gx
+CMD ["python", "main_ai.py"]

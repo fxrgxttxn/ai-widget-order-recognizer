@@ -1,0 +1,10 @@
+FROM python:3.10-slim
+WORKDIR /app
+COPY requirements.txt ./
+RUN pip install --no-cache-dir -r requirements.txt
+COPY collector_service.py ./
+COPY categories_with_seo_v3.json ./
+COPY categories_with_seo_v3_1.json ./
+COPY docs.jsonl ./
+COPY collector_data ./collector_data
+CMD ["python", "collector_service.py"]

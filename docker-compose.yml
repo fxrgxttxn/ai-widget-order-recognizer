@@ -1,0 +1,91 @@
+version: '3.8'
+
+services:
+  loki:
+    image: grafana/loki:3.5.1
+    ports:
+      - "3100:3100"
+    volumes:
+      - loki-data:/loki
+    command: -config.file=/etc/loki/local-config.yaml
+    networks:
+      - appnet
+    restart: unless-stopped 
+
+  grafana:
+    image: grafana/grafana:11.2.1
+    depends_on:
+      - loki
+    ports:
+      - "3000:3000"
+    environment:
+      GF_SECURITY_ADMIN_USER: 
+      GF_SECURITY_ADMIN_PASSWORD: 
+    volumes:
+      - grafana-data:/var/lib/grafana
+    networks:
+      - appnet
+    restart: unless-stopped 
+
+  server_v7:
+    build:
+      context: .
+      dockerfile: Dockerfile.server_v7
+    ports:
+      - "8000:8000"
+    logging:
+      driver: loki
+      options:
+        loki-url: "http://loki:3100/loki/api/v1/push"
+        loki-retries: "5"
+        mode: non-blocking
+    networks:
+      - appnet
+    restart: unless-stopped 
+
+  collector_data:
+    build:
+      context: .
+      dockerfile: Dockerfile.collector_data
+    volumes:
+      - ./collector_data:/collector_data
+    ports:
+      - "8070:8070"
+    logging:
+      driver: loki
+      options:
+        loki-url: "http://loki:3100/loki/api/v1/push"
+        loki-retries: "5"
+        mode: non-blocking
+    networks:
+      - appnet
+    restart: unless-stopped 
+
+
+  main_ai:
+    build:
+      context: .
+      dockerfile: Dockerfile.main_ai
+    volumes:
+      - ./models_cache:/models_cache
+    expose:
+      - "8052:8052"
+    logging:
+      driver: loki
+      options:
+        loki-url: "http://loki:3100/loki/api/v1/push"
+        loki-retries: "5"
+        mode: non-blocking
+    networks:
+      - appnet
+    restart: unless-stopped 
+
+volumes:
+  loki-data:
+  grafana-data:
+  models_cache:
+
+networks:
+  appnet:
+    driver: bridge
+

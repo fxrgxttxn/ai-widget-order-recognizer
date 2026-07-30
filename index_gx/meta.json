@@ -1,0 +1,11 @@
+{
+  "backend": "numpy",
+  "embedder": "qwen",
+  "num_docs": 647,
+  "num_chunks": 3260,
+  "dim": 1024,
+  "batch_size": 8,
+  "max_seq_len": null,
+  "chunk_chars": 800,
+  "chunk_overlap": 50
+}
